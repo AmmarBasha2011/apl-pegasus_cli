@@ -1,0 +1,20 @@
+{
+  "name": "pegasus_cli",
+  "package": "pegasus-cli",
+  "version": "1.0.0",
+  "title": "مكتبة pegasus_cli — مكتبة pegasus_cli للغة APL للغة APL",
+  "description": "مكتبة pegasus_cli للغة APL. كلمات عربية للغة APL تلف حزمة pegasus_cli.",
+  "entry": "pegasus_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pegasus-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pegasus_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pegasus_cli"
+}
